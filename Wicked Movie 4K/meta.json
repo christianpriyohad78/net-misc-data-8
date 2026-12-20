@@ -1,0 +1,38 @@
+{
+  "title": "Wicked Movie 4K",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Wicked Movie 4K.mp4",
+  "segmentTime": 2,
+  "subtitles": [
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 2312,
+      "default": true
+    },
+    {
+      "id": "english_cc_2",
+      "lang": "en",
+      "label": "English (CC) #2",
+      "file": "subs/english_cc_2.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 2954,
+      "default": false
+    },
+    {
+      "id": "french",
+      "lang": "fr",
+      "label": "French",
+      "file": "subs/french.vtt",
+      "sourceFile": "internal#s:2 (mov_text)",
+      "cues": 2020,
+      "default": false
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-20T02:37:56Z"
+}
